@@ -1,0 +1,27 @@
+{
+  "model": "XGBoost",
+  "best_parameters": {
+    "learning_rate": 0.1,
+    "max_depth": 4,
+    "n_estimators": 600
+  },
+  "scale_pos_weight": 2.029,
+  "threshold": 0.5,
+  "features": [
+    "Age",
+    "n_products",
+    "has_second_injury",
+    "fire_involved",
+    "Alcohol",
+    "Drug",
+    "sex_label",
+    "race_label",
+    "hispanic_label",
+    "body_part_label",
+    "diagnosis_clean",
+    "location_label",
+    "product_label",
+    "Stratum",
+    "month"
+  ]
+}

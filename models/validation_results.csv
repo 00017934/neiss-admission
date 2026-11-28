@@ -1,0 +1,5 @@
+,train F1,accuracy,precision,recall (TPR),specificity (TNR),F1,ROC-AUC
+Logistic Regression,0.6037,0.6931,0.5269,0.6915,0.6939,0.5981,0.7664
+Decision Tree,0.6148,0.6963,0.5313,0.682,0.7034,0.5973,0.7683
+Random Forest,0.6918,0.7275,0.5772,0.6527,0.7644,0.6126,0.7862
+XGBoost,0.6525,0.7226,0.5661,0.6842,0.7415,0.6195,0.7877
