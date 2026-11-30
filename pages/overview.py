@@ -33,7 +33,10 @@ overall = df["admitted"].mean() * 100
 
 c1, c2, c3, c4 = st.columns(4)
 c1.metric("Patients", f"{len(filtered):,}")
-c2.metric("Admitted", f"{rate:.1f}%", f"{rate - overall:+.1f} vs all patients", delta_color="off")
+if len(filtered) < len(df):
+    c2.metric("Admitted", f"{rate:.1f}%", f"{rate - overall:+.1f} vs all patients", delta_color="off")
+else:
+    c2.metric("Admitted", f"{rate:.1f}%")
 c3.metric("Average age", f"{filtered['Age'].mean():.1f}")
 c4.metric("Most common cause", short_name(filtered["product_label"].mode()[0]))
 
@@ -81,6 +84,9 @@ else:
     ax.tick_params(axis="x", rotation=45)
     plt.setp(ax.get_xticklabels(), ha="right")
     show(fig)
+
+st.download_button("Download these patients as CSV", filtered.to_csv(index=False),
+                   file_name="neiss_65plus_filtered.csv", mime="text/csv")
 
 st.info(
     "In the full data, upper leg and lower trunk injuries (hips, pelvis) are among the strongest signs of a hospital stay, "

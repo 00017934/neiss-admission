@@ -1,0 +1,5 @@
+.git
+__pycache__
+.ipynb_checkpoints
+data/neiss2025.tsv
+data/neiss2025.xlsx
