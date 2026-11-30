@@ -5,6 +5,12 @@ st.set_page_config(page_title="Who gets admitted?", layout="wide")
 pages = {
     "The data": [
         st.Page("pages/overview.py", title="Overview", default=True),
+        st.Page("pages/explore.py", title="Exploring the data"),
+        st.Page("pages/preparation.py", title="Data preparation"),
+    ],
+    "The model": [
+        st.Page("pages/training.py", title="Training"),
+        st.Page("pages/evaluation.py", title="Evaluation"),
     ],
 }
 
