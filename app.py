@@ -11,6 +11,7 @@ pages = {
     "The model": [
         st.Page("pages/training.py", title="Training"),
         st.Page("pages/evaluation.py", title="Evaluation"),
+        st.Page("pages/predict.py", title="Try a patient"),
     ],
 }
 
