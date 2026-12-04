@@ -17,5 +17,5 @@ pages = {
 
 st.sidebar.caption("6COSC017C Machine Learning, CW1, student 00017934")
 st.sidebar.caption("Data: NEISS 2025, U.S. Consumer Product Safety Commission (public domain)")
-st.sidebar.caption("Code: [GitHub repository](https://github.com/00017934-create/neiss-admission)")
+st.sidebar.caption("Code: [GitHub repository](https://github.com/00017934/neiss-admission)")
 st.navigation(pages).run()
